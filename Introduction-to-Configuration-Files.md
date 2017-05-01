@@ -42,3 +42,4 @@ The majority of simple configurations will specify their settings in the global 
 |filetype|Allowed formats: excel, csv, json, dta|
 |separator|For CSV only, which character should be treated as the field delimeter|
 |name|Name is used to represent the group name to which this file belongs. if `use_schema` is `True`, the name will represent the schema name in the database|
+|use_schema|When writing tables to the database should the table be stored within a schema? Accepted values are True/False. If this value is false the table will have a name in the format `<global name>_<table name>`|
