@@ -45,3 +45,4 @@ The majority of simple configurations will specify their settings in the global 
 |use_schema|Boolean|When writing tables to the database should the table be stored within a schema? Accepted values are True/False. If this value is false the table will have a name in the format `<global name>_<table name>`|
 |import_to_db|Boolean|When a table is finished processing, should the output be written to the database?|
 |add_pks|Boolean|When creating a table should a primary key index be added? (If `True`, the primary key will be based on the `pk` value of the table from the configuration)|
+|web_paths|String or a List of dictionaries with keys of `url` and `pattern`|If the file specified in `source` is unavailable attempt to retrieve the data based on the web_path from URL. The first URL with a matching `pattern` will be chosen|
