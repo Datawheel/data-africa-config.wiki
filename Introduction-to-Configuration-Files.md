@@ -44,3 +44,4 @@ The majority of simple configurations will specify their settings in the global 
 |name|String|Name is used to represent the group name to which this file belongs. if `use_schema` is `True`, the name will represent the schema name in the database|
 |use_schema|Boolean|When writing tables to the database should the table be stored within a schema? Accepted values are True/False. If this value is false the table will have a name in the format `<global name>_<table name>`|
 |import_to_db|Boolean|When a table is finished processing, should the output be written to the database?|
+|add_pks|Boolean|When creating a table should a primary key index be added? (If `True`, the primary key will be based on the `pk` value of the table from the configuration)|
