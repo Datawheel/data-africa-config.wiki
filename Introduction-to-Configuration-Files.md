@@ -50,3 +50,8 @@ The majority of simple configurations will specify their settings in the global 
 |output|String (folder path)|Path to an output _folder_ where output results will be stored|
 |rename|Dictionary|Key, value pairs specifying column rename instructions in the format `original_name: new_name`|
 |tables|Dictionary of Table dictionaries|The tables to create. The key of each table in the `tables` dictionary is used as the table name.
+
+## Table settings
+|Setting|Accepted Type|Description|
+|---|---|---|
+|pk|List of strings|List of columns to define the primary key of a table (required)|
