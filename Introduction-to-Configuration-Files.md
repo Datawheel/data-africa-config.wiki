@@ -37,9 +37,10 @@ The first line of the [crops.yaml](https://github.com/Datawheel/data-africa-conf
 ## Global settings
 The majority of simple configurations will specify their settings in the global scope (more complex files can also specify global settings at the table scope for additionally flexibility). Here is a list explaining the global settings available:
 
-|Setting|Description|
-|---|---|
-|filetype|Allowed formats: excel, csv, json, dta|
-|separator|For CSV only, which character should be treated as the field delimeter|
-|name|Name is used to represent the group name to which this file belongs. if `use_schema` is `True`, the name will represent the schema name in the database|
-|use_schema|When writing tables to the database should the table be stored within a schema? Accepted values are True/False. If this value is false the table will have a name in the format `<global name>_<table name>`|
+|Setting|Accepted Type|Description|
+|---|---|---|
+|filetype|String|Allowed formats: excel, csv, json, dta|
+|separator|String|For CSV only, which character should be treated as the field delimeter|
+|name|String|Name is used to represent the group name to which this file belongs. if `use_schema` is `True`, the name will represent the schema name in the database|
+|use_schema|Boolean|When writing tables to the database should the table be stored within a schema? Accepted values are True/False. If this value is false the table will have a name in the format `<global name>_<table name>`|
+|import_to_db|Boolean|When a table is finished processing, should the output be written to the database?|
