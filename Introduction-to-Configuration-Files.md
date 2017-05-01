@@ -46,3 +46,7 @@ The majority of simple configurations will specify their settings in the global 
 |import_to_db|Boolean|When a table is finished processing, should the output be written to the database?|
 |add_pks|Boolean|When creating a table should a primary key index be added? (If `True`, the primary key will be based on the `pk` value of the table from the configuration)|
 |web_paths|URL or a List of dictionaries with keys of `url` and `pattern`|If the file specified in `source` is unavailable attempt to retrieve the data based on the web_path from URL. The first URL with a matching `pattern` will be chosen|
+|source|String (file path)|Path to file on disk. If the file does not exist, the program will attempt to find a matching web path and download the content to be saved to the source path|
+|output|String (folder path)|Path to an output _folder_ where output results will be stored|
+|rename|Dictionary|Key, value pairs specifying column rename instructions in the format `original_name: new_name`|
+|tables|Dictionary of Table dictionaries|The tables to create. The key of each table in the `tables` dictionary is used as the table name.
